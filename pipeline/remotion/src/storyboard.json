@@ -1,0 +1,263 @@
+{
+  "fps": 30,
+  "canvas": {
+    "width": 1080,
+    "height": 1920,
+    "ratio": "9:16"
+  },
+  "sourceVideo": "source/raw.mp4",
+  "editDecisions": {
+    "trimmedOut": [
+      {
+        "range": [
+          0,
+          8.5
+        ],
+        "reason": "clapboard slate: 'Ready? Yeah. Action.'"
+      },
+      {
+        "range": [
+          19.75,
+          24.44
+        ],
+        "reason": "flubbed retake tail: 'Even just one sample... Sample. Simple. Sorry. There's, like, a reflect-'"
+      }
+    ],
+    "hook": "cold open directly on the usable quote, per user instruction - no freeze-frame or logo sting pre-roll"
+  },
+  "beats": [
+    {
+      "id": "line1",
+      "type": "footage",
+      "srcIn": 8.5,
+      "srcOut": 13.6,
+      "compIn": 0.0,
+      "compOut": 5.1,
+      "captionWords": [
+        {
+          "text": "If",
+          "start": 0.0,
+          "end": 0.14
+        },
+        {
+          "text": "I",
+          "start": 0.22,
+          "end": 0.26
+        },
+        {
+          "text": "could",
+          "start": 0.3,
+          "end": 0.399
+        },
+        {
+          "text": "give",
+          "start": 0.42,
+          "end": 0.559
+        },
+        {
+          "text": "one",
+          "start": 0.819,
+          "end": 0.939
+        },
+        {
+          "text": "quick",
+          "start": 1.079,
+          "end": 1.239
+        },
+        {
+          "text": "win,",
+          "start": 1.319,
+          "end": 1.559
+        },
+        {
+          "text": "it",
+          "start": 1.819,
+          "end": 1.88
+        },
+        {
+          "text": "would",
+          "start": 1.92,
+          "end": 2.039
+        },
+        {
+          "text": "be",
+          "start": 2.079,
+          "end": 2.179
+        },
+        {
+          "text": "to",
+          "start": 2.219,
+          "end": 2.3
+        },
+        {
+          "text": "start",
+          "start": 2.34,
+          "end": 2.559
+        },
+        {
+          "text": "showing",
+          "start": 2.719,
+          "end": 2.979
+        },
+        {
+          "text": "your",
+          "start": 3.019,
+          "end": 3.139
+        },
+        {
+          "text": "face",
+          "start": 3.179,
+          "end": 3.479
+        },
+        {
+          "text": "and",
+          "start": 3.559,
+          "end": 3.72
+        },
+        {
+          "text": "talking",
+          "start": 3.779,
+          "end": 4.1
+        },
+        {
+          "text": "about",
+          "start": 4.139,
+          "end": 4.319
+        },
+        {
+          "text": "what",
+          "start": 4.46,
+          "end": 4.619
+        },
+        {
+          "text": "you",
+          "start": 4.679,
+          "end": 4.799
+        },
+        {
+          "text": "do.",
+          "start": 4.859,
+          "end": 5.059
+        }
+      ],
+      "kicker": "QUICK WIN"
+    },
+    {
+      "id": "cutaway1",
+      "type": "card",
+      "compIn": 5.1,
+      "compOut": 5.93,
+      "bg": "sagebrush",
+      "fg": "bridle",
+      "kicker": "QUICK WIN",
+      "headline": "SHOW YOUR FACE.",
+      "sfxPrompt": "quick soft whoosh transition, paper-like, subtle, no low end"
+    },
+    {
+      "id": "line2",
+      "type": "footage",
+      "srcIn": 14.15,
+      "srcOut": 19.75,
+      "compIn": 5.93,
+      "compOut": 11.53,
+      "captionWords": [
+        {
+          "text": "So",
+          "start": 5.959,
+          "end": 6.079
+        },
+        {
+          "text": "many",
+          "start": 6.16,
+          "end": 6.319
+        },
+        {
+          "text": "business",
+          "start": 6.419,
+          "end": 6.74
+        },
+        {
+          "text": "owners",
+          "start": 6.799,
+          "end": 7.179
+        },
+        {
+          "text": "are",
+          "start": 7.28,
+          "end": 7.559
+        },
+        {
+          "text": "hiding",
+          "start": 7.619,
+          "end": 7.859
+        },
+        {
+          "text": "behind",
+          "start": 7.919,
+          "end": 8.12
+        },
+        {
+          "text": "photos",
+          "start": 8.22,
+          "end": 8.599
+        },
+        {
+          "text": "or",
+          "start": 8.659,
+          "end": 8.72
+        },
+        {
+          "text": "graphics,",
+          "start": 8.839,
+          "end": 9.319
+        },
+        {
+          "text": "but",
+          "start": 9.519,
+          "end": 9.7
+        },
+        {
+          "text": "people",
+          "start": 9.759,
+          "end": 10.079
+        },
+        {
+          "text": "connect",
+          "start": 10.139,
+          "end": 10.859
+        },
+        {
+          "text": "with",
+          "start": 10.899,
+          "end": 11.059
+        },
+        {
+          "text": "people.",
+          "start": 11.179,
+          "end": 11.479
+        }
+      ],
+      "kicker": "QUICK WIN",
+      "emphasize": [
+        "people",
+        "connect",
+        "people."
+      ]
+    },
+    {
+      "id": "outro",
+      "type": "card",
+      "compIn": 11.53,
+      "compOut": 14.53,
+      "bg": "pinecroft",
+      "fg": "homestead",
+      "kicker": "BRAND TIP",
+      "headline": "People connect\nwith people.",
+      "headlineItalic": true,
+      "wordmark": "LESTINA CREATIVE",
+      "sfxPrompt": "soft warm chime accent, single note, gentle brand outro sting"
+    }
+  ],
+  "durationSeconds": 14.53,
+  "durationFrames": 436
+}

@@ -1,0 +1,20 @@
+{
+  "name": "lestina-edit",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "remotion studio src/index.ts",
+    "render": "remotion render src/index.ts VerticalEdit out/lestina-quick-win.mp4",
+    "still": "remotion still src/index.ts VerticalEdit"
+  },
+  "dependencies": {
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "4.0.509",
+    "@remotion/cli": "4.0.509"
+  },
+  "devDependencies": {
+    "typescript": "5.6.3",
+    "@types/react": "18.3.1"
+  }
+}

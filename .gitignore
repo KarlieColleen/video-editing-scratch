@@ -1,0 +1,5 @@
+node_modules/
+pipeline/remotion/node_modules/
+pipeline/remotion/public/raw.mp4
+pipeline/remotion/.remotion/
+*.log

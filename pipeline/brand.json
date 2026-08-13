@@ -1,0 +1,46 @@
+{
+  "name": "Lestina Creative",
+  "logoWordmark": "LESTINA CREATIVE",
+  "monogram": "LC",
+  "font": {
+    "family": "Instrument Serif",
+    "files": {
+      "regular": "fonts/InstrumentSerif-Regular.ttf",
+      "italic": "fonts/InstrumentSerif-Italic.ttf"
+    },
+    "roles": {
+      "heading": { "case": "sentence-or-all-caps", "tracking": 0 },
+      "subheading": { "case": "all-caps-only", "tracking": 100 },
+      "body": { "case": "sentence", "tracking": 0 },
+      "display": { "case": "sentence", "tracking": 0, "style": "italic" }
+    }
+  },
+  "colors": {
+    "bridle":    { "hex": "#362F25", "role": "primary-dark, stand-in for pure black" },
+    "pinecroft": { "hex": "#4B544A", "role": "primary-dark-green" },
+    "saddlewood":{ "hex": "#735240", "role": "secondary-brown" },
+    "sagebrush": { "hex": "#C6CEBC", "role": "secondary-sage" },
+    "linen":     { "hex": "#E9E2D6", "role": "warm cream accent (brand PDF's own listed hex #292221 conflicts with its light swatch/CMYK-implied dark reading and the 'whites and creams, stand-in for white' description; using a swatch-accurate warm cream here — flag to confirm exact hex against the source file)" },
+    "homestead": { "hex": "#FFFCF5", "role": "off-white, stand-in for pure white" }
+  },
+  "approvedCombinations": [
+    { "bg": "bridle", "fg": "homestead", "contrast": "AAA" },
+    { "bg": "bridle", "fg": "linen", "contrast": "AAA" },
+    { "bg": "bridle", "fg": "sagebrush", "contrast": "AA-large" },
+    { "bg": "sagebrush", "fg": "bridle", "contrast": "AAA" },
+    { "bg": "sagebrush", "fg": "saddlewood", "contrast": "AA-large" },
+    { "bg": "sagebrush", "fg": "pinecroft", "contrast": "AAA" },
+    { "bg": "pinecroft", "fg": "homestead", "contrast": "AAA" },
+    { "bg": "pinecroft", "fg": "linen", "contrast": "AAA" },
+    { "bg": "pinecroft", "fg": "sagebrush", "contrast": "AA-large" },
+    { "bg": "linen", "fg": "bridle", "contrast": "AAA" },
+    { "bg": "linen", "fg": "saddlewood", "contrast": "AA-large" },
+    { "bg": "linen", "fg": "pinecroft", "contrast": "AAA" },
+    { "bg": "saddlewood", "fg": "homestead", "contrast": "AAA" },
+    { "bg": "saddlewood", "fg": "linen", "contrast": "AA-large" },
+    { "bg": "saddlewood", "fg": "sagebrush", "contrast": "AA-large" },
+    { "bg": "homestead", "fg": "bridle", "contrast": "AAA" },
+    { "bg": "homestead", "fg": "saddlewood", "contrast": "AA-large" },
+    { "bg": "homestead", "fg": "pinecroft", "contrast": "AAA" }
+  ]
+}
