@@ -38,7 +38,13 @@ export const VerticalEdit: React.FC = () => {
                   src={staticFile(sb.sourceVideo.replace("source/", ""))}
                   startFrom={startFrom}
                   endAt={endAt}
-                  style={{ width: "100%", height: "100%", objectFit: "cover" }}
+                  style={{
+                    width: "100%",
+                    height: "100%",
+                    objectFit: "cover",
+                    // punchier grade: crush the black floor a touch, lift contrast/saturation
+                    filter: "contrast(1.22) brightness(0.96) saturate(1.06)",
+                  }}
                 />
                 <Captions
                   words={beat.captionWords}
@@ -68,12 +74,12 @@ export const VerticalEdit: React.FC = () => {
         );
       })}
 
-      {/* SFX: whoosh under the cutaway card, chime under the outro card */}
+      {/* SFX: whoosh under the cutaway card, camera shutter under the outro card */}
       <Sequence from={Math.round(5.1 * fps) - 3} durationInFrames={Math.round(1.2 * fps)}>
         <Audio src={staticFile("sfx/whoosh.mp3")} volume={0.55} />
       </Sequence>
-      <Sequence from={Math.round(11.53 * fps)} durationInFrames={Math.round(1.6 * fps)}>
-        <Audio src={staticFile("sfx/chime.mp3")} volume={0.6} />
+      <Sequence from={Math.round(11.53 * fps)} durationInFrames={Math.round(1.0 * fps)}>
+        <Audio src={staticFile("sfx/camera-shutter.mp3")} volume={0.7} />
       </Sequence>
 
       {/* Music bed under the whole edit, low under narration */}
