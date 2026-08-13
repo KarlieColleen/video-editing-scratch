@@ -2,7 +2,6 @@ import React from "react";
 import {
   AbsoluteFill,
   Sequence,
-  OffthreadVideo,
   Audio,
   staticFile,
   useVideoConfig,
@@ -10,6 +9,7 @@ import {
 import { FontStyles } from "./Fonts";
 import { Captions } from "./components/Captions";
 import { Card } from "./components/Card";
+import { ZoomFootage } from "./components/ZoomFootage";
 import brand from "./brand.json";
 import storyboard from "./storyboard.json";
 import { Storyboard, Brand } from "./brandTypes";
@@ -34,17 +34,13 @@ export const VerticalEdit: React.FC = () => {
           return (
             <Sequence key={beat.id} from={from} durationInFrames={durationInFrames} name={beat.id}>
               <AbsoluteFill>
-                <OffthreadVideo
-                  src={staticFile(sb.sourceVideo.replace("source/", ""))}
+                <ZoomFootage
+                  src={sb.sourceVideo.replace("source/", "")}
                   startFrom={startFrom}
                   endAt={endAt}
-                  style={{
-                    width: "100%",
-                    height: "100%",
-                    objectFit: "cover",
-                    // punchier grade: crush the black floor a touch, lift contrast/saturation
-                    filter: "contrast(1.22) brightness(0.96) saturate(1.06)",
-                  }}
+                  beatCompIn={beat.compIn}
+                  fps={fps}
+                  zoom={beat.zoom}
                 />
                 <Captions
                   words={beat.captionWords}
@@ -74,12 +70,12 @@ export const VerticalEdit: React.FC = () => {
         );
       })}
 
-      {/* SFX: whoosh under the cutaway card, camera shutter under the outro card */}
+      {/* SFX: whoosh under the cutaway card, bigger swoosh under the outro card pop-up */}
       <Sequence from={Math.round(5.1 * fps) - 3} durationInFrames={Math.round(1.2 * fps)}>
         <Audio src={staticFile("sfx/whoosh.mp3")} volume={0.55} />
       </Sequence>
-      <Sequence from={Math.round(11.53 * fps)} durationInFrames={Math.round(1.0 * fps)}>
-        <Audio src={staticFile("sfx/camera-shutter.mp3")} volume={0.7} />
+      <Sequence from={Math.round(11.53 * fps) - 4} durationInFrames={Math.round(1.2 * fps)}>
+        <Audio src={staticFile("sfx/outro-swoosh.mp3")} volume={0.65} />
       </Sequence>
 
       {/* Music bed under the whole edit, low under narration */}

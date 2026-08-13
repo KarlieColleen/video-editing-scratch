@@ -160,6 +160,13 @@
       "srcOut": 19.75,
       "compIn": 5.93,
       "compOut": 11.53,
+      "zoom": {
+        "rampInStart": 9.519,
+        "holdStart": 9.759,
+        "holdEnd": 10.859,
+        "rampOutEnd": 11.53,
+        "scale": 1.1
+      },
       "captionWords": [
         {
           "text": "So",
@@ -255,7 +262,7 @@
       "headline": "People connect\nwith people.",
       "headlineItalic": true,
       "wordmark": "LESTINA CREATIVE",
-      "sfxPrompt": "single crisp camera shutter click, DSLR photo capture sound, quick snap, no reverb"
+      "sfxPrompt": "smooth swoosh whoosh transition, card reveal accent, airy, no low rumble"
     }
   ],
   "durationSeconds": 14.53,

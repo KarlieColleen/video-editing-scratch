@@ -23,6 +23,15 @@ export type CaptionWord = {
   end: number;
 };
 
+export type ZoomEmphasis = {
+  // all in composition-absolute seconds, same timeline as captionWords
+  rampInStart: number;
+  holdStart: number;
+  holdEnd: number;
+  rampOutEnd: number;
+  scale?: number;
+};
+
 export type FootageBeat = {
   id: string;
   type: "footage";
@@ -33,6 +42,7 @@ export type FootageBeat = {
   captionWords: CaptionWord[];
   kicker: string;
   emphasize?: string[];
+  zoom?: ZoomEmphasis;
 };
 
 export type CardBeat = {
