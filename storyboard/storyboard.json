@@ -1,0 +1,161 @@
+{
+  "canvas": { "w": 1080, "h": 1920, "fps": 30 },
+  "source": {
+    "raw": "source/raw.mp4",
+    "trim_start": 8.30,
+    "trim_end": 19.90,
+    "note": "Slate ('Ready? Yeah. Action.') and the flubbed second take ('Even just one sample... Sample. Simple. Sorry...') are cut. Only the clean, complete sentence is used."
+  },
+  "brand": {
+    "hex": "#efda50",
+    "headline_font": "Liberation Serif Bold @ 80% horizontal scale (condensed simulation of Times New Roman MT Condensed)",
+    "caption_font": "DejaVu Sans Bold"
+  },
+  "hook_variants": [
+    { "id": "A", "style": "curiosity", "text": "ONE QUICK WIN\nFOR YOUR CONTENT" },
+    { "id": "B", "style": "provocative", "text": "STOP HIDING\nBEHIND PHOTOS" },
+    { "id": "C", "style": "direct-benefit", "text": "SHOW YOUR FACE.\nBUILD MORE TRUST." }
+  ],
+  "default_hook_variant": "A",
+  "cards": [
+    {
+      "id": "hook",
+      "start": 8.30,
+      "end": 10.059,
+      "layout": "inset_pip",
+      "pip_position": "bottom-right",
+      "pip_scale": 0.42,
+      "background": "brand_yellow_texture",
+      "caption_line": "If I could give one quick win,",
+      "words": [
+        {"text": "If", "start": 8.500, "end": 8.640},
+        {"text": "I", "start": 8.720, "end": 8.760},
+        {"text": "could", "start": 8.800, "end": 8.899},
+        {"text": "give", "start": 8.920, "end": 9.059},
+        {"text": "one", "start": 9.319, "end": 9.439},
+        {"text": "quick", "start": 9.579, "end": 9.739},
+        {"text": "win,", "start": 9.819, "end": 10.059}
+      ],
+      "sfx_in": "film_advance",
+      "sfx_out": "whoosh_transition",
+      "notes": "Hook headline card (one of hook_variants) big + bold in brand yellow, speaker in small inset bottom-right so viewer clocks a real person is talking. Whip-pan/flash to full screen on the whoosh."
+    },
+    {
+      "id": "b1",
+      "start": 10.319,
+      "end": 11.979,
+      "layout": "full_talking_head",
+      "caption_line": "it would be to start showing your face",
+      "words": [
+        {"text": "it", "start": 10.319, "end": 10.380},
+        {"text": "would", "start": 10.420, "end": 10.539},
+        {"text": "be", "start": 10.579, "end": 10.679},
+        {"text": "to", "start": 10.719, "end": 10.800},
+        {"text": "start", "start": 10.840, "end": 11.059},
+        {"text": "showing", "start": 11.219, "end": 11.479},
+        {"text": "your", "start": 11.519, "end": 11.639},
+        {"text": "face", "start": 11.679, "end": 11.979}
+      ],
+      "motion": "slow_punch_in_1.0_to_1.06",
+      "notes": "No cutaway here on purpose — the line is literally about showing your face, so we stay on her face."
+    },
+    {
+      "id": "b2",
+      "start": 12.059,
+      "end": 13.559,
+      "layout": "full_talking_head",
+      "caption_line": "and talking about what you do.",
+      "words": [
+        {"text": "and", "start": 12.059, "end": 12.220},
+        {"text": "talking", "start": 12.279, "end": 12.600},
+        {"text": "about", "start": 12.639, "end": 12.819},
+        {"text": "what", "start": 12.960, "end": 13.119},
+        {"text": "you", "start": 13.179, "end": 13.299},
+        {"text": "do.", "start": 13.359, "end": 13.559}
+      ],
+      "motion": "continue_punch_in_1.06_to_1.10"
+    },
+    {
+      "id": "b3",
+      "start": 14.179,
+      "end": 14.960,
+      "layout": "full_talking_head",
+      "caption_line": "So many business owners",
+      "words": [
+        {"text": "So", "start": 14.179, "end": 14.299},
+        {"text": "many", "start": 14.380, "end": 14.539},
+        {"text": "business", "start": 14.639, "end": 14.960}
+      ],
+      "motion": "hold_1.10"
+    },
+    {
+      "id": "c_broll_photos",
+      "start": 15.019,
+      "end": 17.539,
+      "layout": "full_broll_cutaway",
+      "broll_type": "photo_stack",
+      "broll_candidates": ["broll/TALIAFERRO_PHOTOGRAPHS_*_websize.jpg", "broll/Paris Fine Art Photographer-*.jpg", "broll/Rome Family Photographer-*.jpg"],
+      "broll_count": 2,
+      "caption_line": "owners are hiding behind photos or graphics,",
+      "words": [
+        {"text": "owners", "start": 15.019, "end": 15.399},
+        {"text": "are", "start": 15.500, "end": 15.779},
+        {"text": "hiding", "start": 15.839, "end": 16.079},
+        {"text": "behind", "start": 16.139, "end": 16.340},
+        {"text": "photos", "start": 16.440, "end": 16.819},
+        {"text": "or", "start": 16.879, "end": 16.940},
+        {"text": "graphics,", "start": 17.059, "end": 17.539}
+      ],
+      "motion": "ken_burns_slow_zoom_each_photo",
+      "treatment": "polaroid_frame_white_border + slight_drop_shadow, photo slides/flashes in on 'photos', second photo swaps in on 'graphics,'",
+      "sfx_in": "shutter_click",
+      "sfx_mid": "shutter_click",
+      "notes": "Visual pun: literal photos covering/blocking the frame while she says 'hiding behind photos'."
+    },
+    {
+      "id": "d_broll_connection",
+      "start": 17.739,
+      "end": 19.90,
+      "layout": "full_broll_cutaway",
+      "broll_type": "video_clip",
+      "broll_candidates": ["broll/IMG_5266.MOV", "broll/IMG_5278.MOV", "broll/IMG_5298.MOV", "broll/IMG_5299.MOV", "broll/IMG_5300.MOV"],
+      "broll_count": 1,
+      "caption_line": "but people connect with people.",
+      "words": [
+        {"text": "but", "start": 17.739, "end": 17.920},
+        {"text": "people", "start": 17.979, "end": 18.299},
+        {"text": "connect", "start": 18.359, "end": 19.079},
+        {"text": "with", "start": 19.119, "end": 19.279},
+        {"text": "people.", "start": 19.399, "end": 19.699}
+      ],
+      "motion": "cover_full_frame_no_zoom_let_footage_breathe",
+      "treatment": "no polaroid frame here — full bleed real footage, warm, contrasts with the flat 'hiding' photos beat",
+      "sfx_in": "soft_swipe",
+      "hold_past_last_word": 0.20,
+      "notes": "Cut back to talking head at end for the outro beat; held slightly past 'people.' before the cut."
+    },
+    {
+      "id": "outro",
+      "start": 19.90,
+      "end": 21.40,
+      "layout": "full_talking_head",
+      "caption_line": null,
+      "words": [],
+      "endcard": {
+        "show": true,
+        "text": "SHOW UP.\nBE SEEN.",
+        "style": "matches hook headline treatment, brand yellow condensed serif, small hairline rule + handle-style footer row like reference slide"
+      },
+      "sfx_in": "whoosh_transition",
+      "sfx_out": "outro_stinger",
+      "notes": "1.5s silent tag after the audio ends — talking head freeze/hold-last-frame with end card text overlay and stinger, matches short-form CTA outros."
+    }
+  ],
+  "audio": {
+    "music_bed": "sfx/music_bed.mp3",
+    "music_bed_gain_db": -22,
+    "duck_under_vo_db": -8,
+    "vo_source": "trimmed dialogue track, untouched"
+  },
+  "total_duration_estimate": 21.40
+}

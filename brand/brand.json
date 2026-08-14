@@ -1,0 +1,14 @@
+{
+  "hex_primary": "#efda50",
+  "hex_primary_name": "brand yellow",
+  "font_requested": "Times New Roman MT Condensed",
+  "font_fallback_available": "Liberation Serif Bold (metric-compatible w/ Times New Roman) + 80% horizontal scale to simulate condensed",
+  "font_caption_sans_fallback": "DejaVu Sans Bold (for smaller karaoke caption body text, sans-serif companion like the reference slide)",
+  "reference_style_notes": [
+    "Bold, tall, tightly-tracked condensed serif headline in brand yellow over dark/photo background",
+    "Small sans-serif caption/subtitle text below headline in same yellow, letter-spaced, uppercase",
+    "Thin hairline rule under top nav-style label row (brand name / handle), small caps, white",
+    "Bottom footer row: url/left, 'SLIDE 0X' style counter/right, small white caps text",
+    "Whimsical thin white hand-drawn arrow/circle accents pointing at subject"
+  ]
+}
